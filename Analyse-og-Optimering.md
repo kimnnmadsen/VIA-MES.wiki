@@ -1,4 +1,14 @@
-Kapitel 5, Task 4.
+Lean og Industri 4.0
+
+Værdikæde analyse
+
+Produktionsplanlægning
+
+MES4 Analyse
+
+
+[Tidsstudier](Tidsstudier)
+
 
 Tidsplanlægning
 
