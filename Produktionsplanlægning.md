@@ -1,6 +1,6 @@
 Følgende Produktionsplan blev lagt inden produktionen blev startet
 | Ordre | Part | Antal | Longest Operation Time | Part Time | Total Time | Operation Min. Time | Start Time | End Time | 
-
+| ----- | ---- | ----- | ---------------------- | --------- | ---------- | ------------------- | ---------- | -------- |
 | 1000 | 10004 BB-Cheapy | 5 | 00:01:00 | 00:02:42 | 00:06:42 | 00:05:00 | 2022-04-19 13:00 | 2022-04-19 13:06 |  
 | 1001 | 10001 BB-Super | 5 | 00:01:25 | 00:03:10 | 00:08:50 | 00:07:05 | 2022-04-19 13:05 | 2022-04-19 13:13 | 
 | 1002 | 10002 BB-Lefty | 5 | 00:01:20 | 00:02:43 | 00:08:03 | 00:06:40 | 2022-04-19 13:12 | 2022-04-19 13:20 | 
