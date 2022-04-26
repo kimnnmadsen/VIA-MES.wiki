@@ -38,9 +38,9 @@ Der er en lille afvigelse i forhold til det som er målt manuelt og det som syst
 | Station | Process Tid [sek] | - |  Transport Tid [sek] | - |
 | ------- | ----------------- | - | -------------------- | - |
 |         | Før | Tilrettet | Før | Tilrettet |
-| Front Cover |  | 2 |  | 12 | | 14 |
-| Drilling |  | 8 | | 12 | | 20 |
-| Robot |  | 85 | | 16 | | 100 | 
+| Front Cover | 4 | 2 | 0 | 12 |
+| Drilling | 16 | 8 | 0 | 12 |
+| Robot | 23 | 85 | 0 | 16 |
 | Camera Check |  | 1 |  | 27 | | 28 |
 | Manuel Back Cover |  | 6 | | 12 |
 | Extract Finished WP |  | 7 | | 12 |
