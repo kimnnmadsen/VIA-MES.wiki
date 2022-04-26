@@ -44,7 +44,7 @@ Der er en lille afvigelse i forhold til det som er målt manuelt og det som syst
 | Camera Check | 2 | 1 | 0 | 27 |
 | Manuel Back Cover | 4 | 6 | 0 | 12 |
 | Extract Finished WP | 4 | 7 | 0 | 12 |
-| Total |  | 109 |  | 91 |
+| Total | 53 | 109 | 0 | 91 |
 
 [FESTO-Tidsstudier.xlsx](https://github.com/kimnnmadsen/VIA-MES/files/8562110/FESTO-Tidsstudier.xlsx)
 
