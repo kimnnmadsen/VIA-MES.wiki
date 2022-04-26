@@ -40,10 +40,10 @@ Der er en lille afvigelse i forhold til det som er målt manuelt og det som syst
 |         | Før | Tilrettet | Før | Tilrettet |
 | Front Cover |  | 2 |  | 12 | | 14 |
 | Drilling |  | 8 | | 12 | | 20 |
-| Robot |  | 84 | | 16 | | 100 | 
+| Robot |  | 85 | | 16 | | 100 | 
 | Camera Check |  | 1 |  | 27 | | 28 |
 | Manuel Back Cover |  | 6 | | 12 |
 | Extract Finished WP |  | 7 | | 12 |
-| Total |  | 108 |  | 91 |
+| Total |  | 109 |  | 91 |
 
 
