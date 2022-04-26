@@ -31,3 +31,7 @@ Efter produktionen blev kørt igennem blev tiden holdt rimeligt godt. Dog kan ma
 | 1007 | 10004 BB-Cheapy | 10 | 2022-04-19 13:37 | 2022-04-19 13:49 | 19.04.2022 13:37 | 19.04.2022 14:06 | 
 | 1001 | 10001 BB-Super | 8 | 2022-04-19 13:47 | 2022-04-19 14:01 | 19.04.2022 13:47 | 19.04.2022 14:07 | 
 |  |  | 48 |  |  |  |  | 
+
+[ProduktionsPlan.xlsx](https://github.com/kimnnmadsen/VIA-MES/files/8561988/ProduktionsPlan.xlsx)
+
+
