@@ -1,4 +1,9 @@
 Følgende Produktionsplan blev lagt inden produktionen blev startet
+Der er taget udgangspunkt i den længste operations tid til at definere hvor mange der kan laves inden for en time. Her Operation Min. Time
+Total tid er Antal * Længste opererations tid + 1 Part tid.
+Start tid er Operations Min. Time + Startiden for tidligere ordre så der ikke kommer flere ordre end anlægget kan producere.
+End time er Start tid + Total Tid.
+
 | Ordre | Part | Antal | Longest Operation Time | Part Time | Total Time | Operation Min. Time | Start Time | End Time | 
 | ----- | -------------- | -- | ------- | -------- | -------- | -------- | ---------------- | ---------------- |
 | 1000 | 10004 BB-Cheapy | 5 | 00:01:00 | 00:02:42 | 00:06:42 | 00:05:00 | 2022-04-19 13:00 | 2022-04-19 13:06 |  
