@@ -17,5 +17,6 @@ Herefter blev der hentet data fra MES4
 | ------- | ----------------- | - | -------------------- | - | ------------------- | - |
 |         | Manuel | Digital | Manuel | Digital | Manuel | Digital |
 | Front Cover | 2,22 | 2 | 12 | 12 | 14,22 | 14 |
+
 [FESTO-Tidsstudier.xlsx](https://github.com/kimnnmadsen/VIA-MES/files/8561103/FESTO-Tidsstudier.xlsx)
 
