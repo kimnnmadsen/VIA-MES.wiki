@@ -10,7 +10,7 @@ Der er lavet 3 forskellige målinger på [BB-Super](BB-Super) hvor resultatet bl
 | Manuel Back Cover | 180,67 | 6,28 | 10,37 | 16,65 |
 | Extract Finished Workpiece | 200 | 7,48 | 11,85 | 19,33 |
  
-Herefter blev der hentet data fra MES4
+Der hentet data fra MES4 med efterfølgende analyse i forhold til de manuelle tidsstudier
 [OrderPosSteps.csv](https://github.com/kimnnmadsen/VIA-MES/files/8561252/OrderPosSteps.csv)
 
 | Station | Process Tid [sek] | - |  Transport Tid [sek] | - | Total Station [sek] | - |
