@@ -34,5 +34,16 @@ Der hentet data fra MES4 med efterfølgende analyse i forhold til de manuelle ti
 
 Der er en lille afvigelse i forhold til det som er målt manuelt og det som systemet har målt, eftersom det er svært at matche hvornår systemet starter sin måling og hvornår man starter den manuelle måling. Total tiden var næsten det sammen med en afvigelse på 1 sek.
 
-[FESTO-Tidsstudier.xlsx](https://github.com/kimnnmadsen/VIA-MES/files/8561103/FESTO-Tidsstudier.xlsx)
+
+| Station | Process Tid [sek] | - |  Transport Tid [sek] | - |
+| ------- | ----------------- | - | -------------------- | - |
+|         | Før | Tilrettet | Før | Tilrettet |
+| Front Cover |  | 2 |  | 12 | | 14 |
+| Drilling |  | 8 | | 12 | | 20 |
+| Robot |  | 84 | | 16 | | 100 | 
+| Camera Check |  | 1 |  | 27 | | 28 |
+| Manuel Back Cover |  | 6 | | 12 |
+| Extract Finished WP |  | 7 | | 12 |
+| Total |  | 108 |  | 91 |
+
 
