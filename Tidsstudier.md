@@ -41,9 +41,9 @@ Der er en lille afvigelse i forhold til det som er målt manuelt og det som syst
 | Front Cover | 4 | 2 | 0 | 12 |
 | Drilling | 16 | 8 | 0 | 12 |
 | Robot | 23 | 85 | 0 | 16 |
-| Camera Check |  | 1 |  | 27 | | 28 |
-| Manuel Back Cover |  | 6 | | 12 |
-| Extract Finished WP |  | 7 | | 12 |
+| Camera Check | 2 | 1 | 0 | 27 |
+| Manuel Back Cover | 4 | 6 | 0 | 12 |
+| Extract Finished WP | 4 | 7 | 0 | 12 |
 | Total |  | 109 |  | 91 |
 
 [FESTO-Tidsstudier.xlsx](https://github.com/kimnnmadsen/VIA-MES/files/8562110/FESTO-Tidsstudier.xlsx)
