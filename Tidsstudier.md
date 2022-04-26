@@ -7,5 +7,7 @@ Der er lavet 3 forskellige målinger på [BB-Super](BB-Super) hvor resultatet bl
 | iDrill | 36,06 | 10,12 | 11,72 | 21,84 |
 | Robot | 135,62 | 85,39 | 14,17 | 99,56 |
 | Camera Check | 164,02 | 3,19 | 25,21 | 28,4 | 
-| Manuel Back Cover | 180
+| Manuel Back Cover | 180,67 | 6,28 | 10,37 | 16,65 |
+| Extract Finished Workpiece | 200 | 7,48 | 11,85 | 19,33 |
+ 
 [FESTO-Tidsstudier.xlsx](https://github.com/kimnnmadsen/VIA-MES/files/8561103/FESTO-Tidsstudier.xlsx)
