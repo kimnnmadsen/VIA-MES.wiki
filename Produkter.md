@@ -1,4 +1,4 @@
-* BB-Super
+* [BB-Super](BB-Super)
 * BB-Lefty
 * BB-Righty
 * BB-Cheapy
