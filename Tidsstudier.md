@@ -46,4 +46,5 @@ Der er en lille afvigelse i forhold til det som er målt manuelt og det som syst
 | Extract Finished WP |  | 7 | | 12 |
 | Total |  | 109 |  | 91 |
 
+[FESTO-Tidsstudier.xlsx](https://github.com/kimnnmadsen/VIA-MES/files/8562110/FESTO-Tidsstudier.xlsx)
 
