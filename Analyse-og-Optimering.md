@@ -8,6 +8,6 @@ MES4 Analyse
 
 [Tidsstudier](Tidsstudier)
 
-[Produktionsplanlægning](Tidsstudier)
+[Produktionsplanlægning](Produktionsplanlægning)
 
 Productionsdata
