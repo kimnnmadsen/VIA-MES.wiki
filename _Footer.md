@@ -1,4 +1,5 @@
 * [Analyse og Optimering](Analyse-og-Optimering)
+* * [Overall Equipment Efficiency](Overall-Equipment-Efficiency)
 * [Produkter](Produkter)
 * * [BB-Super](BB-Super)
 * [Tidsstudier](Tidsstudier)
