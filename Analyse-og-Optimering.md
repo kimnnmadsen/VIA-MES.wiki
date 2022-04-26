@@ -5,6 +5,7 @@ Værdikæde analyse
 Produktionsplanlægning
 
 MES4 Analyse
+* [Overall Equipment Efficiency](Overall-Equipment-Efficiency)
 
 [Tidsstudier](Tidsstudier)
 
